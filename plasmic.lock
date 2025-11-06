@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "projectId": "8EXvdTCc3Kvw6nk4HMrRfm",
+      "version": "latest",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "type": "globalVariant",
+          "assetId": "3g58hX2kay6F",
+          "checksum": "13a46c0082b03b762d0b20d675fc940d"
+        },
+        {
+          "assetId": "8EXvdTCc3Kvw6nk4HMrRfm",
+          "type": "projectCss",
+          "checksum": "f7e33467997c7a7547f02f57406fc422"
+        },
+        {
+          "assetId": "8EXvdTCc3Kvw6nk4HMrRfm",
+          "checksum": "99124d60cbc09f90dcf2173eba67326d",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "8EXvdTCc3Kvw6nk4HMrRfm",
+          "checksum": "6e1427cdc0a6ca853b4db9f77bd443ab",
+          "type": "styleTokensProvider"
+        },
+        {
+          "type": "renderModule",
+          "assetId": "vfBusSm_MdkK",
+          "checksum": "5434050f717c4ce377473532f1c61ce1"
+        },
+        {
+          "type": "cssRules",
+          "assetId": "vfBusSm_MdkK",
+          "checksum": "5434050f717c4ce377473532f1c61ce1"
+        }
+      ],
+      "codegenVersion": "0.0.2"
+    }
+  ],
+  "cliVersion": "0.1.348"
+}
